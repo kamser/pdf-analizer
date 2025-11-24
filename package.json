@@ -1,0 +1,11 @@
+{
+  "name": "pdf_analizer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "testrun"
+  },
+  "author": "",
+  "license": "ISC"
+}
