@@ -1,1 +1,5 @@
 node_modules/
+lib/
+spec/helpers/jasmine_examples
+spec/jasmine_examples
+spec/support
